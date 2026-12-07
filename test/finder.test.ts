@@ -6,7 +6,7 @@
 
 /* eslint-disable require-await */
 import path from 'node:path'
-import delay from 'delay'
+import { delay } from 'es-toolkit'
 import should from 'should'
 import { describe, it } from 'vitest'
 import { Finder, PathFinder } from '../src/finder'
