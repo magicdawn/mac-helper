@@ -2,6 +2,17 @@ import { stripVTControlCharacters } from 'node:util'
 import { dedent } from 'es-toolkit'
 import { exec } from 'tinyexec'
 
+export enum BundleIdPreset {
+  Finder = 'com.apple.finder',
+  PathFinder = 'com.cocoatech.PathFinder',
+  QSpace = 'com.jinghaoshe.qspace.pro',
+  FindAnyFile = 'org.tempel.findanyfile',
+  Brave = 'com.brave.Browser',
+  Chrome = 'com.google.Chrome',
+  Hammerspoon2 = 'net.tenshu.Hammerspoon-2',
+  OmniDiskSweeper = 'com.omnigroup.OmniDiskSweeper',
+}
+
 export const Hammerspoon2Ipc = {
   /**
    * jsCode 需要使用分号
